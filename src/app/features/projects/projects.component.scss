@@ -1,0 +1,15 @@
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 2.5rem;
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+.project-wrapper {
+  animation: fadeUp 0.8s ease forwards;
+  opacity: 0;
+}

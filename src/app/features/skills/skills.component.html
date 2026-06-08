@@ -1,0 +1,17 @@
+<section class="skills-section section-padding">
+  <div class="container">
+    <app-section-header 
+      title="Technical Skills" 
+      subtitle="Technologies and tools I work with to deliver high-quality software.">
+    </app-section-header>
+
+    <div class="skills-grid">
+      <div class="skill-category glass-panel animate-fade-up" *ngFor="let category of skillCategories; let i = index" [style.animation-delay]="i * 0.1 + 's'">
+        <h3 class="category-title">{{ category.title }}</h3>
+        <div class="skills-list">
+          <app-tech-badge *ngFor="let skill of category.skills" [label]="skill"></app-tech-badge>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

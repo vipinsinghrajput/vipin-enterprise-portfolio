@@ -1,0 +1,18 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.8rem;
+  background-color: rgba(56, 189, 248, 0.1); /* Secondary color with low opacity */
+  color: var(--secondary-color);
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: all var(--transition-fast);
+
+  &:hover {
+    background-color: rgba(56, 189, 248, 0.2);
+    transform: translateY(-2px);
+  }
+}

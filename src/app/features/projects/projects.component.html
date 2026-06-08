@@ -1,0 +1,14 @@
+<section class="projects-section section-padding">
+  <div class="container">
+    <app-section-header 
+      title="Featured Projects" 
+      subtitle="Some of the key enterprise projects I've built and delivered.">
+    </app-section-header>
+
+    <div class="projects-grid">
+      <div class="project-wrapper" *ngFor="let project of projects; let i = index" [style.animation-delay]="i * 0.1 + 's'">
+        <app-project-card [project]="project"></app-project-card>
+      </div>
+    </div>
+  </div>
+</section>

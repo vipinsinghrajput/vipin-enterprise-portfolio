@@ -1,0 +1,32 @@
+<section class="about-section section-padding">
+  <div class="container">
+    <app-section-header 
+      title="About Me" 
+      subtitle="A brief introduction to my background and expertise.">
+    </app-section-header>
+
+    <div class="about-grid">
+      <div class="about-content animate-fade-up">
+        <p class="about-text">
+          With over 2 years of professional experience, I specialize in building <strong>enterprise-grade software solutions</strong>. 
+          My expertise lies in architecting robust backend systems, designing scalable REST APIs, and developing complex 
+          microservices using the Java and Spring Boot ecosystem.
+        </p>
+        
+        <ul class="highlights-list">
+          <li *ngFor="let item of highlights">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="highlight-icon"><path d="m9 18 6-6-6-6"/></svg>
+            {{ item }}
+          </li>
+        </ul>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card glass-panel animate-fade-up" *ngFor="let stat of stats; let i = index" [style.animation-delay]="i * 0.1 + 's'">
+          <h3 class="stat-value">{{ stat.value }}</h3>
+          <p class="stat-label">{{ stat.label }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

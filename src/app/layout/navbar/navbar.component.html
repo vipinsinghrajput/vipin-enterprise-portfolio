@@ -1,0 +1,30 @@
+<nav class="navbar" [ngClass]="{'scrolled': isScrolled}">
+  <div class="container navbar-container">
+    <a href="#home" class="logo">
+      <span class="logo-accent">Vipin</span>Rajput
+    </a>
+
+    <!-- Desktop Menu -->
+    <ul class="nav-links desktop-menu">
+      <li *ngFor="let link of navLinks">
+        <a [href]="link.href" class="nav-link">{{ link.name }}</a>
+      </li>
+    </ul>
+
+    <!-- Mobile Menu Toggle -->
+    <button class="menu-toggle" (click)="toggleMenu()" aria-label="Toggle Menu">
+      <span class="bar" [ngClass]="{'open': isMenuOpen}"></span>
+      <span class="bar" [ngClass]="{'open': isMenuOpen}"></span>
+      <span class="bar" [ngClass]="{'open': isMenuOpen}"></span>
+    </button>
+  </div>
+
+  <!-- Mobile Menu Dropdown -->
+  <div class="mobile-menu glass-panel" [ngClass]="{'open': isMenuOpen}">
+    <ul class="nav-links-mobile">
+      <li *ngFor="let link of navLinks">
+        <a [href]="link.href" class="nav-link" (click)="closeMenu()">{{ link.name }}</a>
+      </li>
+    </ul>
+  </div>
+</nav>

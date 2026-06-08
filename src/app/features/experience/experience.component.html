@@ -1,0 +1,29 @@
+<section class="experience-section section-padding">
+  <div class="container">
+    <app-section-header 
+      title="Work Experience" 
+      subtitle="My professional journey and key responsibilities.">
+    </app-section-header>
+
+    <div class="timeline-container">
+      <div class="timeline-item animate-fade-up" *ngFor="let exp of experiences; let i = index" [style.animation-delay]="i * 0.2 + 's'">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content glass-panel">
+          <div class="timeline-header">
+            <h3 class="role">{{ exp.role }}</h3>
+            <span class="period">{{ exp.period }}</span>
+          </div>
+          <h4 class="company">{{ exp.company }}</h4>
+          <p class="desc">{{ exp.description }}</p>
+          
+          <ul class="responsibilities">
+            <li *ngFor="let res of exp.responsibilities">
+              <span class="bullet">▹</span>
+              {{ res }}
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
