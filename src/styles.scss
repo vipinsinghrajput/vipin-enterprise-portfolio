@@ -18,7 +18,7 @@
   --font-family: 'Inter', sans-serif;
   
   /* Spacing & Layout */
-  --section-padding: 6rem 2rem;
+  --section-padding: 4rem 1.5rem;
   --container-width: 1200px;
   --border-radius-sm: 8px;
   --border-radius-md: 12px;
@@ -27,6 +27,12 @@
   /* Transitions */
   --transition-fast: 0.2s ease;
   --transition-normal: 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --section-padding: 2.5rem 1rem;
+  }
 }
 
 * {
