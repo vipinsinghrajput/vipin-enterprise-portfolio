@@ -35,7 +35,8 @@
   box-sizing: border-box;
 }
 
-html {
+html, body {
+  overflow-x: hidden;
   scroll-behavior: smooth;
 }
 
@@ -44,7 +45,10 @@ body {
   background-color: var(--bg-color);
   color: var(--text-primary);
   line-height: 1.6;
-  overflow-x: hidden;
+}
+
+.section-padding {
+  padding: var(--section-padding);
 }
 
 h1, h2, h3, h4, h5, h6 {

@@ -9,7 +9,6 @@ import { CommonModule } from '@angular/common';
     <button class="btn" [ngClass]="variant" [type]="type">
       <span class="content-wrapper">
         <ng-content></ng-content>
-        <span>{{ label }}</span>
       </span>
     </button>
   `,
