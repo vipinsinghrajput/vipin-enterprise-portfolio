@@ -14,7 +14,7 @@ export class ExperienceComponent {
     {
       company: 'Dollop Infotech',
       role: 'Java Developer',
-      period: '2022 - Present',
+      period: '2024 - Present',
       description: 'Developing enterprise-grade applications and microservices in the banking and SaaS domain.',
       responsibilities: [
         'Developed enterprise-grade banking microservices',
